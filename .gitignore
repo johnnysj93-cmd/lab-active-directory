@@ -1,0 +1,9 @@
+# Discos e imágenes de máquinas virtuales
+*.vdi
+*.vbox*
+*.iso
+*.ova
+
+# Sistema
+desktop.ini
+Thumbs.db
